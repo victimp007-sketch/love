@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#180711">
+  <meta name="description" content="A little love story and a heartfelt apology for my Lokkhi Bow.">
+  <title>Amr Lokkhi Bow — Love Story ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#home">♡ <span>Amr Lokkhi Bow</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#story">Our Story</a><a href="#gallery">Memories</a><a href="#promise">Promise</a><a href="#surprise">Surprise</a>
+    </div>
+    <div class="nav-actions"><button class="icon-btn" id="night" aria-label="Toggle night mode" title="Night mode">☾</button><button class="music-btn" id="music">♫ <span>Music</span></button></div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow">A little love story, written from my heart</p>
+      <h1>Amr Lokkhi Bow <span>❤️</span></h1>
+      <p class="hero-sub">Some words may disappear. My love never will.</p>
+      <div class="hero-couple" aria-hidden="true"><span class="orbit orbit-one">♥</span><span class="orbit orbit-two">♡</span><span class="couple-emoji">🫂</span><span class="sparkle">✦</span></div>
+      <button class="primary-btn" id="openLetter">💌 Open my heart</button>
+      <p class="scroll-hint">A small surprise is waiting below ↓</p>
+    </div>
+    <div class="side-note">I still choose you. Every day. <b>♥</b></div>
+  </header>
+
+  <main>
+    <section class="sorry-section" id="story">
+      <div class="section-heading"><span class="eyebrow">A note for you</span><h2>Five days of অভিমান…</h2><p>I miss your smile more than I can explain.</p></div>
+      <div class="sorry-card glass-card">
+        <div class="big-heart" aria-hidden="true">💗</div>
+        <div><h3>Sorry, my Lokkhi Bow</h3><p>5 din age ami “I Love U” bole je text ta delete kore diyechi, ota niye tomar mon kharap hoyeche—ami bujhte parchi. Amar obhiman ba rag diye tomake koshto dewa uchit hoyni. Ami chai na ekta deleted message amader vhalovashar modde durutto toiri koruk im sorry lokkhi.</p><p>Tomar feelings amar kache important. Tumi chaile amake bolo ki koshto peyecho; ami shunbo, bujhar chesta korbo. Kono pressure nei—shudhu chai amra abar mon khule kotha boli. ❤️</p><button class="soft-btn" id="heartBtn">Send you a little love 💞</button></div>
+      </div>
+    </section>
+
+    <section class="story-section">
+      <div class="section-heading"><span class="eyebrow">Our little universe</span><h2>Our Love Story</h2><p>Every chapter is special because you are in it.</p></div>
+      <div class="story-grid">
+        <article class="glass-card story-card"><span class="card-icon">✨</span><h3>My favourite person</h3><p id="typed" aria-live="polite"></p></article>
+        <article class="glass-card story-card"><span class="card-icon">🥺</span><h3>What I wish for</h3><p>I don't want to win an argument. I want to understand you, respect your feelings, and make space for both of us to be heard.</p></article>
+        <article class="glass-card story-card"><span class="card-icon">💗</span><h3>One gentle reminder</h3><p>A deleted text cannot delete the care, memories, and love I feel for you. I hope we can make a new happy memory together.</p></article>
+      </div>
+    </section>
+
+   
+<section id="gallery" class="gallery-section">
+
+  <style>
+    .gallery-section {
+      padding: 70px 20px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .gallery-section .section-heading h2 {
+      color: #ff8fbd;
+      font-size: clamp(28px, 5vw, 42px);
+      margin: 12px 0;
+    }
+
+    .gallery-section .section-heading p {
+      color: #d8b7c8;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      max-width: 950px;
+      margin: 35px auto;
+    }
+
+    .memory-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 22px;
+      background: #251323;
+      border: 1px solid rgba(255, 120, 180, .35);
+      box-shadow: 0 8px 25px rgba(255, 50, 130, .15);
+      transition: transform .4s ease, box-shadow .4s ease;
+      animation: memoryReveal .8s ease both;
+    }
+
+    .memory-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 15px 35px rgba(255, 50, 130, .3);
+    }
+
+    .memory-card img {
+      width: 100%;
+      height: 290px;
+      display: block;
+      object-fit: cover;
+      transition: transform .7s ease;
+      cursor: pointer;
+    }
+
+    .memory-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .memory-caption {
+      padding: 17px 12px;
+      color: white;
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(135deg, #35182f, #241326);
+    }
+
+    .memory-caption b {
+      display: block;
+      color: #ff9ac8;
+      font-size: 17px;
+      margin-bottom: 7px;
+    }
+
+    .memory-caption small {
+      color: #e8c4d5;
+      font-size: 12px;
+    }
+
+    .tiny-note {
+      color: #d9a9c0;
+      font-size: 13px;
+      margin-top: 20px;
+    }
+
+    @keyframes memoryReveal {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+      .gallery-section {
+        padding: 45px 14px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .memory-card img {
+        height: 260px;
+      }
+
+      .memory-caption b {
+        font-size: 16px;
+      }
+    }
+
+    /* Tablet */
+    @media (min-width: 601px) and (max-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .memory-card img {
+        height: 240px;
+      }
+    }
+
+    /* Reduced motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      .memory-card {
+        animation: none;
+        transition: none;
+      }
+
+      .memory-card img {
+        transition: none;
+      }
+    }
+  </style>
+
+  <div class="section-heading">
+    <span class="eyebrow">Little moments, forever memories</span>
+    <h2>Our Memories 📸</h2>
+    <p>Every picture holds a piece of my heart ❤️</p>
+  </div>
+
+  <div class="gallery" id="galleryGrid">
+
+    <div class="memory-card">
+      <img src="img/1.jpeg" alt="Our First Memory" loading="lazy">
+      <div class="memory-caption">
+        <b>Our First Smile ❤️</b>
+        <small>A moment I'll never forget</small>
+      </div>
+    </div>
+
+    <div class="memory-card">
+      <img src="img/2.jpeg" alt="My Favourite Person" loading="lazy">
+      <div class="memory-caption">
+        <b>My Favourite Person 🥺</b>
+        <small>You are my happiness</small>
+      </div>
+    </div>
+
+    <div class="memory-card">
+      <img src="img/3.jpeg" alt="Forever Us" loading="lazy">
+      <div class="memory-caption">
+        <b>Forever Us 💕</b>
+        <small>My today and every tomorrow</small>
+      </div>
+    </div>
+
+    <div class="memory-card">
+      <img src="img/4.jpeg" alt="Beautiful Memories" loading="lazy">
+      <div class="memory-caption">
+        <b>Beautiful Memories 🌹</b>
+        <small>Every moment with you matters</small>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="tiny-note">
+    Every picture tells our little love story. ❤️
+  </p>
+
+</section>
+
+
+    <section class="promise-section" id="promise">
+      <div class="section-heading"><span class="eyebrow">A promise, not just words</span><h2>Forever Promise 💍</h2></div>
+      <div class="promise-card"><div class="ring" aria-hidden="true">💍</div><h3>My Promise to You</h3><p>I promise to listen before I react,<br>to choose kindness over ego,<br>to respect your feelings,<br>and to keep choosing us—one day at a time.</p><strong>With all my love, always. ❤️</strong></div>
+    </section>
+
+    <section class="play-section">
+      <div class="play-card glass-card"><span class="card-icon">🎵</span><h3>Our little melody</h3><p>A gentle browser-generated tune. Tap play to hear it.</p><div class="vinyl" id="vinyl">♥</div><button class="soft-btn" id="play">▶ Play / Pause</button><small id="musicStatus">Music is off</small></div>
+      <div class="play-card glass-card" id="hugCard"><span class="card-icon">🫂</span><h3>A warm virtual hug</h3><div class="hug-art" id="hugArt">🤗</div><p>Sending you a hug, with no pressure and lots of care.</p><button class="soft-btn" id="hug">Send a hug ❤️</button><small id="hugText" aria-live="polite"></small></div>
+      <div class="play-card glass-card"><span class="card-icon">💓</span><h3>Heart full of love</h3><p>Tap below and let a little love fill the screen.</p><button class="soft-btn" id="burst">Heart explosion ✨</button></div>
+    </section>
+
+    <section id="surprise" class="surprise-section">
+      <div class="section-heading"><span class="eyebrow">Just for you</span><h2>A Secret Surprise 🎁</h2><p>Open it whenever you feel ready.</p></div>
+      <button class="gift-btn" id="surpriseBtn"><span>🎁</span><b>Open your surprise</b></button>
+      <div class="surprise-message" id="surpriseText" hidden><div class="surprise-heart">💖</div><h3>If I had to choose again…</h3><p>I'd still choose you. Not because every day is perfect, but because you are worth understanding, caring for, and growing with. Today, tomorrow, and all my tomorrows. ❤️</p><p>Shob kichur poreo ami tomakei beche nebo amr tomr moto kawore nah tomre theke better kawre re nah ami shudu tomrei chai tumi mane tumi eta amr bacchami hoileo hea ami bacchai. Karon tumi amar kache shudhu vhalobasha na, tumi amar mayai agle rakha manush. Aj, agami kal, ar amar protita agami-teo shudhu tumi-i. ❤️</p><small>Forever & Always — তোমার পাগল</small></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-heart">♡ ∞ ♡</div><p>Together, with patience and love.</p><span>Amr Lokkhi Bow ❤️</span></footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="letter" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close" id="close" aria-label="Close letter">×</button>
+      <div class="letter-decoration">💌 🌹 💗</div>
+      <h2 id="letterTitle">To my Lokkhi Bow</h2>
+      <div class="letter-scroll">
+        <p>Shuno Amr lokkhi bow,</p>
+        <p>Aj tomake amar moner kichu kotha bolte chai. Jani na kothagulo porar por tumi ki bhabbe, tobe protita kotha amar nijer hridoy theke bolchi. Ami hoyto tomar upor rag kori, obhiman kori, kokhono chup hoye jai. Hoyto kokhono emon kichu bole feli, jeta tomar mon kharaper karon hoye daray. Kintu bishash koro, tomake koshto dewar iccha amar kokhono chilo na.Tumi jano, ekta chotto "I love you" message delete hoye jete pare, kintu sei message-er pechhone thaka amar bhalobashata to delete hoye jay na. Ami hoyto rag kore message muche felte pari, kotha bola bondho rakhte pari, kintu tomar proti amar onubhutigulo kivabe muchhbo bolo? Ami to tomake shudhu bhalo somoyer jonno bhalobashini. Tomar rag, obhiman, mon kharap, kanna—sobkichu niyei tomake bhalobeshechi.</p>
+        <p>Majhe majhe amar-o khub koshto hoy. Jokhon tomar sathe kotha bolte iccha kore othoch obhimaner karone bolte pari na, jokhon tomar ektu ador-er opekkhay thaki othoch chupchap thakte hoy, tokhon nijer kachei nijeke khub oshohay lage.
+
+Ami hoyto sobsomoy amar koshtogulo prokash korte pari na. Kintu tar mane ei noy je amar kichu onubhuti hoy na. Amio chai tumi amake ektu bojho, amar obhimanguloo ektu onubhob koro.
+
+Ami tomar kache onek kichu chai na. Shudhu Tomr kase tomrei chai .
+
+Jano bow, ami jokhon tomar sathe future-er kotha bhabi, tokhon sekhane onek boro kono shopno dekhi na. Ami shudhu dekhi, ekdin amra pasapashi bose thakbo biddo boyosh ei, choto khato bishoy niye jhogra korbo, abar kichukhon por nijerai heshe felbo. Tomar mon kharap hole ami tomake joriye dhorbo, ar amar mon kharap hole tumi ektu ador kore bolbe, "Ki hoyeche tomar?"
+
+Amar kache ei choto choto muhurto guloi onek boro shukh.</p>
+        <p>Ami jani na ami tomar kache kotota perfact hote parbo, kotota tomre happiness dite parbo. Tobe ami amr sorbochoo ta diya dibo. Tomar chokhe amar jonno valobasha dekhte chai, tomar mukhe hashi dekhte chai.
+
+Ar ekta kotha…
+
+Ami tomake harate chai na. Tomar sathe rag kore din shesh korte chai na. Tomar obhimangulo omimangshito rekhe ghumate chai na.
+
+Ami chai, jiboner shesh boyosheo tomar pashe bose tomake bolte—Jano bow, eto bochor poreo ami tomar preme notun kore pori. 🥺</p>
+        <p>Tai please tomr paa 2 ta dori, amar upor rag korleo amake nijer theke dure shoriye dio na. Amar bhul gulo dhoriye dio, amake bujhiye dio, amio amr sorbochho ta dite tomr jmn chao tmn hoye jabo
+
+Ami tomake onek beshi vhalobashi. Hoyto amar prokash korar dhoronta sobsomoy thik hoy na, kintu amar valobashata mithya noy.
+
+Tumi amar kache shudhu ekjon manush nao, tumi sei manush ta, jake niye ami amar baki jibonta shundor kore katate chai.
+
+Bhalo theko, amar lokkhi bow. Ar mone rekho, tomar ei pagol manush ta tomake aj-o bhishon valobashe. ❤️
+
+</p>
+
+<br>
+<p>Jano, prithibite hajaroo manush ache, kintu amar kache tomar moto apon keu nei. Hoyto ami shobshomoy tomake bujhte pari na, hoyto rag er mathay emon kichu bole feli, ja tomar mon bhenge dey. Kintu bishash koro, amar protita rag er araleo tomake hariye felar bhoy lukiye thake.
+
+Ami jani na, future amader jibone koto ta shukh ashbe, koto ta kosto opekkha korche. Shudhu etotuku jani, jiboner shesh din porjonto tomar haat ta dhore rakhte chai. Tomar hashir karon hote chai, tomar kannar shomoy ashroy hote chai.
+
+Kokhono jodi amar upor obhiman hoy, amake chere dure shore jeo na. Ektu boko, ektu rag koro, kintu amar haat ta chere dio na. Karon tomake chara jibon hoyto cholbe, kintu shei jibone amar beche thakar anondota thakbe na.
+
+Ekdin hoyto amader chule pak dhorbe, mukhe boyosher chap porbe, hatte gele eke oporer haat dhorte hobe. Shedin-o ami tomar dike takiye bolte chaibo—
+
+"Dekho, eto bochor poreo amar prithibir shobcheye shundor manush ta tumi-i roye gecho."
+
+Ami tomar kache nikhut manush howar protishruti dite parbo na. Kintu protishruti dicchi, hajaroo opurnotar majheo tomake vhalobashar cheshtata kokhono thamabo na.
+
+Karon ami shudhu ajker jonno tomake chai na, ami tomake chai amar protita agami-te, protita prarthonay, jiboner shesh nishshash porjonto. Tumi amar jiboner emon ekta golpo, jar shesh ta ami konodin likhte chai na.
+
+vhalobashi tomay, amar lokkhi bow. ❤️
+</p>
+  
+        <p class="letter-sign">Iti, <br>Tomar obhimani pagol,<br>Tomar Cutie,<br>
+Je protibar rag koreo dinsheshe tomar kachei fire aste chay❤️🥺 </p>
+      </div>
+      <button class="primary-btn letter-done" id="letterDone">I read it ❤️</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
